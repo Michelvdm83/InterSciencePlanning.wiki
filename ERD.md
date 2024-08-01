@@ -1,1 +1,1 @@
-![Interscience](https://github.com/user-attachments/assets/f6d9871c-d7a0-453f-87ae-b096f2120afd)
+![Interscience](https://github.com/user-attachments/assets/9440555b-a596-4e9e-8447-a7716e69a17e)
